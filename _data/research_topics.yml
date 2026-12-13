@@ -55,6 +55,15 @@ ongoing:
     researchers:
       - name: "Shuhao Cui"
         name_ja: "崔 書豪"
+  - title: "Request routing for LLM inference on multiple GPUs"
+    title_ja: "複数 GPU 上の LLM 推論におけるリクエストルーティング"
+    summary: "Studying how to route requests across GPUs in LLM serving, where reusing KV caches and balancing load pull in opposite directions."
+    summary_ja: "複数の GPU で LLM の推論サービスを動かすとき、各リクエストをどの GPU に送るかを研究しています。KV キャッシュの再利用と負荷分散の間にあるトレードオフに注目しています。"
+    url: "/contents/research/multi_gpu_llm_routing"
+    tags: ["LLM", "GPU", "scheduling", "HPC", "distributed-computing"]
+    researchers:
+      - name: "Yuima Takeshima"
+        name_ja: "竹嶋 唯真"
 
 past:
   - section: "2025"
